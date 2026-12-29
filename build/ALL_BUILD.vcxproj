@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{9BD7DF69-4F41-346F-A3BF-275150A1411B}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.28000.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\theto\Desktop\SimpleDetune\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/theto/Desktop/SimpleDetune/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -SC:/Users/theto/Desktop/SimpleDetune -BC:/Users/theto/Desktop/SimpleDetune/build --check-stamp-file C:/Users/theto/Desktop/SimpleDetune/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\SDKs\vst3sdk\cmake\templates\projectversion.h.in;C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\4.2.1\CMakeCCompiler.cmake;C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\4.2.1\CMakeCXXCompiler.cmake;C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\4.2.1\CMakeRCCompiler.cmake;C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\4.2.1\CMakeSystem.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/theto/Desktop/SimpleDetune/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -SC:/Users/theto/Desktop/SimpleDetune -BC:/Users/theto/Desktop/SimpleDetune/build --check-stamp-file C:/Users/theto/Desktop/SimpleDetune/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\SDKs\vst3sdk\cmake\templates\projectversion.h.in;C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\4.2.1\CMakeCCompiler.cmake;C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\4.2.1\CMakeCXXCompiler.cmake;C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\4.2.1\CMakeRCCompiler.cmake;C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\4.2.1\CMakeSystem.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Users\theto\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\ZERO_CHECK.vcxproj">
+      <Project>{C00681F4-B777-3C33-A6CE-97A915F184D1}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\SimpleDetune.vcxproj">
+      <Project>{12205DAA-29A9-3496-A648-BBB7782AB0DB}</Project>
+      <Name>SimpleDetune</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\base.vcxproj">
+      <Project>{C13186C4-12B3-33AD-B3B4-B96C61BF66BC}</Project>
+      <Name>base</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\public.sdk\samples\vst-utilities\moduleinfotool\moduleinfotool.vcxproj">
+      <Project>{2A9AF28F-70FF-3D48-82A0-424C8B927F75}</Project>
+      <Name>moduleinfotool</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\pluginterfaces.vcxproj">
+      <Project>{46256F05-71B0-3189-8F2C-B599F273F9D6}</Project>
+      <Name>pluginterfaces</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\sdk.vcxproj">
+      <Project>{04706BB1-6C13-33FD-9510-B30D40924A82}</Project>
+      <Name>sdk</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\sdk_common.vcxproj">
+      <Project>{A9923FEC-9302-39D4-BDA5-6108CACE35B0}</Project>
+      <Name>sdk_common</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\sdk_hosting.vcxproj">
+      <Project>{0404BDB7-ECE6-351E-A50C-8FE57177DEA3}</Project>
+      <Name>sdk_hosting</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\public.sdk\samples\vst-hosting\validator\validator.vcxproj">
+      <Project>{1113BA7D-6CE8-3055-948F-E40955F811D3}</Project>
+      <Name>validator</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\VSTGUI.build\vstgui\lib\vstgui.vcxproj">
+      <Project>{742532DD-FF9C-305A-A800-F1A2FA52E4BC}</Project>
+      <Name>vstgui</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\VSTGUI.build\vstgui\standalone\vstgui_standalone.vcxproj">
+      <Project>{453852BD-8F8C-33B7-9607-DE9484116111}</Project>
+      <Name>vstgui_standalone</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\vstgui_support.vcxproj">
+      <Project>{62380D32-1395-3EF1-ADF0-AAE05C18E9AB}</Project>
+      <Name>vstgui_support</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\VSTGUI.build\vstgui\uidescription\vstgui_uidescription.vcxproj">
+      <Project>{04D405A2-152A-3581-9371-EAB5C97F8E38}</Project>
+      <Name>vstgui_uidescription</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\theto\Desktop\SimpleDetune\build\vst3sdk\VSTGUI.build\vstgui\uidescription-scripting\vstgui_uiscripting.vcxproj">
+      <Project>{FE4B7B09-725B-32D7-B026-AC24E692099F}</Project>
+      <Name>vstgui_uiscripting</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

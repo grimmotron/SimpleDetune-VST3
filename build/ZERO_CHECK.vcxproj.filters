@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\theto\Desktop\SimpleDetune\build\CMakeFiles\50aee77c91822eff0fcfb7e7787a777e\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{5D39E6AC-1B9B-3A81-8D13-F4F06ED74D07}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

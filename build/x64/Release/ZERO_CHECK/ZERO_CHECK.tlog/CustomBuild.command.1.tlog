@@ -1,0 +1,10 @@
+^C:\USERS\THETO\DESKTOP\SIMPLEDETUNE\BUILD\CMAKEFILES\50AEE77C91822EFF0FCFB7E7787A777E\GENERATE.STAMP.RULE
+setlocal
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -SC:/Users/theto/Desktop/SimpleDetune -BC:/Users/theto/Desktop/SimpleDetune/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/theto/Desktop/SimpleDetune/build/SimpleDetune.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

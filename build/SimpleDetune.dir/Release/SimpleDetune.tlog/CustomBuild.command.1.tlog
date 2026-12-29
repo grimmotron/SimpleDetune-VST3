@@ -1,0 +1,70 @@
+^C:\USERS\THETO\DESKTOP\SIMPLEDETUNE\RESOURCE\DETUNE.UIDESC
+setlocal
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -E copy_if_different C:/Users/theto/Desktop/SimpleDetune/resource/detune.uidesc C:/Users/theto/Desktop/SimpleDetune/build/VST3/Release/SimpleDetune.vst3/Contents/Resources/detune.uidesc
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -E echo "[SMTG] Copied C:/Users/theto/Desktop/SimpleDetune/resource/detune.uidesc to C:/Users/theto/Desktop/SimpleDetune/build/VST3/Release/SimpleDetune.vst3/Contents/Resources/detune.uidesc"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\THETO\DESKTOP\SIMPLEDETUNE\RESOURCE\BACKGROUND.PNG
+setlocal
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -E copy_if_different C:/Users/theto/Desktop/SimpleDetune/resource/background.png C:/Users/theto/Desktop/SimpleDetune/build/VST3/Release/SimpleDetune.vst3/Contents/Resources/background.png
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -E echo "[SMTG] Copied C:/Users/theto/Desktop/SimpleDetune/resource/background.png to C:/Users/theto/Desktop/SimpleDetune/build/VST3/Release/SimpleDetune.vst3/Contents/Resources/background.png"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\THETO\DESKTOP\SIMPLEDETUNE\RESOURCE\BACKGROUND_2X.PNG
+setlocal
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -E copy_if_different C:/Users/theto/Desktop/SimpleDetune/resource/background_2x.png C:/Users/theto/Desktop/SimpleDetune/build/VST3/Release/SimpleDetune.vst3/Contents/Resources/background_2x.png
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -E echo "[SMTG] Copied C:/Users/theto/Desktop/SimpleDetune/resource/background_2x.png to C:/Users/theto/Desktop/SimpleDetune/build/VST3/Release/SimpleDetune.vst3/Contents/Resources/background_2x.png"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\THETO\DESKTOP\SIMPLEDETUNE\RESOURCE\KNOB.PNG
+setlocal
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -E copy_if_different C:/Users/theto/Desktop/SimpleDetune/resource/knob.png C:/Users/theto/Desktop/SimpleDetune/build/VST3/Release/SimpleDetune.vst3/Contents/Resources/knob.png
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -E echo "[SMTG] Copied C:/Users/theto/Desktop/SimpleDetune/resource/knob.png to C:/Users/theto/Desktop/SimpleDetune/build/VST3/Release/SimpleDetune.vst3/Contents/Resources/knob.png"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\THETO\DESKTOP\SIMPLEDETUNE\RESOURCE\KNOB_2X.PNG
+setlocal
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -E copy_if_different C:/Users/theto/Desktop/SimpleDetune/resource/knob_2x.png C:/Users/theto/Desktop/SimpleDetune/build/VST3/Release/SimpleDetune.vst3/Contents/Resources/knob_2x.png
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -E echo "[SMTG] Copied C:/Users/theto/Desktop/SimpleDetune/resource/knob_2x.png to C:/Users/theto/Desktop/SimpleDetune/build/VST3/Release/SimpleDetune.vst3/Contents/Resources/knob_2x.png"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\THETO\DESKTOP\SIMPLEDETUNE\CMAKELISTS.TXT
+setlocal
+C:\Users\theto\scoop\apps\cmake\current\bin\cmake.exe -SC:/Users/theto/Desktop/SimpleDetune -BC:/Users/theto/Desktop/SimpleDetune/build --check-stamp-file C:/Users/theto/Desktop/SimpleDetune/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vstgui-ui-description version="1">
+	<fonts>
+	</fonts>
+	<colors>
+		<color name="Panel" rgba="#1e1f22ff"/>
+		<color name="TextFrame" rgba="#5a5f66ff"/>
+	</colors>
+	<bitmaps>
+		<!-- One long picture with all 49 knob positions below each other.
+		     Frame 0 = -24, frame 24 = 0, frame 48 = +24.
+		     Size values are in points; the *_2x.png file is the same picture at double
+		     resolution for high-DPI screens (it is picked automatically). -->
+		<bitmap name="background" path="background.png"/>
+		<bitmap name="background#2x" path="background_2x.png" scale-factor="2"/>
+		<bitmap name="knob" path="knob.png" multiframe-size="120, 120" multiframe-num-frames="49" mulitframe-frames-per-row="1"/>
+		<bitmap name="knob#2x" path="knob_2x.png" scale-factor="2"/>
+	</bitmaps>
+	<control-tags>
+		<!-- 100 = kParamSemitones in source/paramids.h -->
+		<control-tag name="Detune" tag="100"/>
+	</control-tags>
+	<template name="view" class="CViewContainer" bitmap="background" origin="0, 0" size="240, 280" minSize="240, 280" maxSize="240, 280" transparent="false" background-color="Panel" mouse-enabled="true" opacity="1">
+		<!-- The knob: double-click resets it to 0 -->
+		<view class="CAnimKnob" control-tag="Detune" bitmap="knob" origin="60, 50" size="120, 120" default-value="0.5" min-value="0" max-value="1" wheel-inc-value="0.02" mouse-enabled="true" transparent="true" opacity="1"/>
+		<!-- Value read-out (you can also click it and type a number) -->
+		<view class="CTextEdit" control-tag="Detune" origin="60, 215" size="120, 28" font="~ NormalFontBig" font-color="~ WhiteCColor" back-color="~ TransparentCColor" frame-color="TextFrame" frame-width="1" style-round-rect="true" round-rect-radius="6" text-alignment="center" mouse-enabled="true" transparent="false" title="0 st"/>
+	</template>
+</vstgui-ui-description>

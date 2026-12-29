@@ -50,4 +50,6 @@ smtg_target_add_plugin_resources(SimpleDetune
         resource/background_2x.png
         resource/knob.png
         resource/knob_2x.png
+        resource/value.png
+        resource/value_2x.png
 )

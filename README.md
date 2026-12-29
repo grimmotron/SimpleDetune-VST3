@@ -5,13 +5,13 @@ Designed with guitar and bass in mind (down-tuning simulator, capo-free detunes)
 any instrument or track.
 
 <p align="center">
-  <img src="resource/SimpleDetune01.png" alt="Simple Detune - single stepped detune knob" width="240">
+  <img src="resource/SimpleDetune02.png" alt="Simple Detune - single stepped detune knob" width="240">
 </p>
 
 ## Features
 
 - One knob, 49 detented positions, one semitone per step (displayed as `-12 st`, `+7 st`, ...)
-- Turn the knob, drag it, scroll the mouse wheel, or click the read-out and type a number
+- Turn the knob or scroll the mouse wheel; the graphic read-out follows every step
 - Double-click the knob to reset to 0
 - Clean click-free parameter changes (smoothed dry/wet crossfade)
 - Constant, host-reported latency — pitch stays stable, including at the 0 position
@@ -61,8 +61,9 @@ Everything visual lives in `resource/` and is rendered with Blender. Every image
 |---|---|
 | `background.png` / `background_2x.png` | 240 x 280 px (480 x 560 for 2x) window background |
 | `knob.png` / `knob_2x.png` | filmstrips: 49 knob images (120 x 120 px, 240 x 240 for 2x) stacked vertically (frame 0 = -24, frame 24 = 0, frame 48 = +24) |
+| `value.png` / `value_2x.png` | filmstrip: 49 read-out images (28 x 28 px, 56 x 56 for 2x) laid out **horizontally in one row** (unlike the vertical knob strip), same frame order (frame 0 = -24, frame 48 = +24) |
 | `detune.uidesc` | VSTGUI XML layout: knob and read-out positions, window size, 1x/2x bitmap pairing |
-| `SimpleDetune01.png` | screenshot used above (repo only, not part of the plug-in) |
+| `SimpleDetune02.png` | screenshot used above (repo only, not part of the plug-in) |
 
 To re-render the knob: render 49 frames turning from -135° to +135° on a transparent background,
 stack them vertically
